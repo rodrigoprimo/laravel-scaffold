@@ -54,7 +54,7 @@ ___
 
 ## Linters
 
-The project has [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer),
+The project has [PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer),
  [PHP Mess Detector](https://phpmd.org/download/index.html) configured as linters, the files
 containing the rules used by them are phpmd.xml and phpcs.xml. As for fixers we have
 [PHP CS Fixer](https://github.com/FriendsOfPHP/PHP-CS-Fixer#installation)
